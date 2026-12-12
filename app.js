@@ -2,7 +2,7 @@
 const STORAGE_KEY = "♡ CozyScript_notes_v2";
 
 // Change this URL to your Render backend URL after deployment.
-const API_URL = "http://localhost:3000";
+const API_URL = "https://cozyscript.onrender.com";
 
 const COLORS = ["cream", "pink", "blue", "green", "lavender", "peach"];
 
