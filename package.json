@@ -1,0 +1,15 @@
+{
+  "name": "cozyscript",
+  "version": "1.0.0",
+  "description": "CozyScript online notes application",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
